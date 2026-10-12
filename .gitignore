@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local source documents and duplicate portrait (not public website assets)
+/*.pdf
+/profilephoto.png
+
+# Local credentials and private configuration
+/.aws/
+/.codex/
+*.key

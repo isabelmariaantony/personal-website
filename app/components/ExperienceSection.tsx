@@ -4,7 +4,7 @@ export function ExperienceSection() {
   return (
     <section id="experience" className="portfolio-section">
       <div className="section-header">
-        <span className="section-label">Where I've worked</span>
+        <span className="section-label">Where I&apos;ve worked</span>
       </div>
 
       <div className="exp-list">
@@ -13,9 +13,9 @@ export function ExperienceSection() {
             <div className="exp-meta">
               <div className="exp-meta-left">
                 <p className="exp-role">{entry.role}</p>
-                <p className="exp-company">{entry.company} &middot; {entry.location}</p>
+                <p className="exp-company">{entry.company}{entry.location ? ` · ${entry.location}` : ''}</p>
               </div>
-              <span className="exp-dates">{entry.start} &ndash; {entry.end}</span>
+              <span className="exp-dates">{entry.date}</span>
             </div>
 
             <ul className="exp-bullets">
@@ -23,6 +23,16 @@ export function ExperienceSection() {
                 <li key={j}>{bullet}</li>
               ))}
             </ul>
+
+            {entry.links && (
+              <div className="project-links">
+                {entry.links.map((link) => (
+                  <a key={link.href} href={link.href} className="project-link" target="_blank" rel="noopener noreferrer">
+                    {link.label}
+                  </a>
+                ))}
+              </div>
+            )}
 
             <div className="tech-pill-row">
               {entry.tech.map((t) => (

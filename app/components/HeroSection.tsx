@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { PERSON, HERO } from '@/app/config';
 
 /* Colored squares that arc across the hero (blue → purple → pink)
@@ -78,19 +79,17 @@ export function HeroSection() {
           </div>
         </div>
 
-        {/* Right: character illustration */}
-        <div className="hero-character" aria-hidden="true">
-          {/*
-            TODO: Replace this placeholder with your own photo or illustration:
-            <img src="/images/your-photo.png" alt="" className="character-img" />
-
-            Or remove the hero-text and go fully visual like the original.
-          */}
+        {/* Portrait */}
+        <div className="hero-character">
           <div className="character-figure">
-            <div className="character-placeholder">
-              <span role="img" aria-hidden="true">🧑‍💻</span>
-              <small>Your photo here</small>
-            </div>
+            <Image
+              src="/profile.png"
+              alt={`Portrait of ${PERSON.fullName}`}
+              fill
+              sizes="(max-width: 720px) 260px, (max-width: 960px) 280px, 320px"
+              className="character-img"
+              preload
+            />
           </div>
         </div>
       </div>
