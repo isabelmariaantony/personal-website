@@ -180,7 +180,12 @@ export const PROJECTS: ProjectEntry[] = [
       'Implemented secure file uploads using presigned S3 URLs and tested validation logic to accommodate flight schedule discrepancies.',
     ],
     tech: ['Python', 'AWS Lambda', 'S3', 'API Gateway', 'Amazon Bedrock'],
-    links: [],
+    links: [
+  {
+    label: 'GitHub',
+    href: 'https://github.com/isabelmariaantony/BruinRides-Showcase',
+  },
+],
   },
 
   {
@@ -191,7 +196,12 @@ export const PROJECTS: ProjectEntry[] = [
       'Translated Figma designs into web components, implementing dynamic countdowns and animated visual elements while collaborating with design and development teams through GitHub.',
     ],
     tech: ['Svelte', 'TypeScript', 'CSS', 'Figma', 'Git'],
-    links: [],
+    links: [
+  {
+    label: 'GitHub',
+    href: 'https://github.com/qwerhacks/main-2026',
+  },
+],
   },
 
   {
