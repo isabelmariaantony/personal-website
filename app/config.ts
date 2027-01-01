@@ -107,6 +107,19 @@ export interface ExperienceEntry {
   links?: PortfolioLink[];
 }
 export const EXPERIENCE: ExperienceEntry[] = [
+  
+  {
+    company: 'OpenBK — DataRes Consulting at UCLA',
+    role: 'Data Science Consultant',
+    date: '2026–Present',
+    bullets: [
+      'Conduct technical research and comparative analysis of AI-assisted grading platforms to inform modeling approaches for a confidential client.',
+      'Developed an NLP-based regression proof of concept using Amazon SageMaker to explore automated assessment approaches.',
+      'Collaborate with a student consulting team and participate in weekly client meetings to evaluate technical requirements and potential solutions.',
+    ],
+    tech: ['Python', 'NLP', 'Amazon SageMaker', 'Machine Learning'],
+  },
+
   {
     company: 'SPIE Optics + Photonics Conference — Applications of Machine Learning Symposium',
     role: 'Research Speaker & Author',
@@ -169,16 +182,7 @@ export const PROJECTS: ProjectEntry[] = [
     tech: ['Python', 'AWS Lambda', 'S3', 'API Gateway', 'Amazon Bedrock'],
     links: [],
   },
-  {
-    name: 'AI-Assisted Assessment',
-    date: '2026–Present',
-    description: [
-      'Collaborated with a DataRes consulting team to research and evaluate AI-assisted grading systems for a confidential client.',
-      'Developed an NLP-based regression proof of concept using Amazon SageMaker to explore automated assessment approaches.',
-    ],
-    tech: ['Python', 'NLP', 'Amazon SageMaker', 'Machine Learning'],
-    links: [],
-  },
+
   {
     name: 'QWER Hacks',
     date: '2026–Present',
