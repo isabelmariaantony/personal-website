@@ -235,7 +235,22 @@ export const PROJECTS: ProjectEntry[] = [
     tech: ['R', 'Biological Modeling', 'Simulation'],
     links: [],
   },
+  {
+    name: 'Automated Pill Dispenser', date: '2024',
+    description: [
+      'Developed a medication scheduling and dispensing system integrating a web application, backend service, and Arduino-based hardware.',
+      'Built a React interface for managing medication schedules and a Node.js backend for pill-to-compartment associations and scheduled dispensing.',
+      'Integrated Arduino firmware with the backend to coordinate automated medication dispensing.',
+    ],
+    tech: ['React', 'JavaScript', 'Node.js', 'C++', 'Arduino'],
+    links: [
+      { label: 'GitHub: Frontend', href: `${GITHUB_URL}/pill-scheduler-frontend` },
+      { label: 'GitHub: Backend', href: `${GITHUB_URL}/pill-scheduler-backend` },
+      { label: 'GitHub: Arduino', href: `${GITHUB_URL}/pill-scheduler-arduino` },
+    ],
+  },
 ];
+
 
 export const SOCIAL_LINKS = [
   { label: 'GitHub', href: GITHUB_URL },
