@@ -39,7 +39,7 @@ export const NAV_LINKS = [
 
 export const HERO = {
   greeting: "Hi, I'm",
-  bio: "I'm a Computer Science and Engineering student at UCLA. My work spans machine learning for healthcare, autonomous robotics, and computational modeling of biological systems. I've presented research at SPIE Optics + Photonics and built applications for dementia screening and heart-sound classification.",
+  bio: "I'm a Computer Science and Engineering student at UCLA. My work spans applied machine learning, autonomous robotics, cloud architecture, and software development. I've authored peer-reviewed research, presented at SPIE Optics + Photonics, and developed AI-powered healthcare applications.",
   ctas: [
     { label: 'View my projects →', href: '#projects', primary: true },
     { label: 'Get in touch', href: '#contact', primary: false },
@@ -64,10 +64,28 @@ export const HIGH_SCHOOL_ACHIEVEMENTS = [
   'SAT: 1510',
 ];
 
+
 export const TECHNICAL_SKILLS = [
-  { label: 'Languages', items: ['Python', 'Java', 'MATLAB', 'R', 'JavaScript', 'HTML/CSS'] },
-  { label: 'ML / Data', items: ['TensorFlow', 'scikit-learn', 'pandas', 'NumPy', 'FAISS'] },
-  { label: 'Tools', items: ['Git/GitHub', 'SQLite', 'Figma'] },
+  {
+    label: 'Languages',
+    items: ['Python', 'C++', 'Java', 'TypeScript', 'JavaScript', 'MATLAB', 'R', 'HTML/CSS'],
+  },
+  {
+    label: 'ML / Data',
+    items: ['TensorFlow', 'scikit-learn', 'pandas', 'NumPy', 'FAISS', 'Amazon SageMaker'],
+  },
+  {
+    label: 'Cloud / Backend',
+    items: ['AWS Lambda', 'Amazon S3', 'API Gateway', 'Amazon Bedrock', 'REST APIs', 'SQLite'],
+  },
+  {
+    label: 'Web Development',
+    items: ['Svelte', 'Streamlit'],
+  },
+  {
+    label: 'Tools',
+    items: ['Git/GitHub', 'Figma', 'VS Code'],
+  },
 ];
 
 export const HONORS = [
@@ -139,6 +157,39 @@ export interface ProjectEntry {
   links: PortfolioLink[];
 }
 export const PROJECTS: ProjectEntry[] = [
+  
+  {
+    name: 'Bruin Rideshare',
+    date: '2026–Present',
+    description: [
+      'Designed a serverless backend for a UCLA student rideshare platform connecting students traveling to LAX at similar times.',
+      'Integrated Amazon Bedrock to extract flight information from ticket screenshots and AeroDataBox to independently verify flight details.',
+      'Implemented secure file uploads using presigned S3 URLs and tested validation logic to accommodate flight schedule discrepancies.',
+    ],
+    tech: ['Python', 'AWS Lambda', 'S3', 'API Gateway', 'Amazon Bedrock'],
+    links: [],
+  },
+  {
+    name: 'AI-Assisted Assessment',
+    date: '2026–Present',
+    description: [
+      'Collaborated with a DataRes consulting team to research and evaluate AI-assisted grading systems for a confidential client.',
+      'Developed an NLP-based regression proof of concept using Amazon SageMaker to explore automated assessment approaches.',
+    ],
+    tech: ['Python', 'NLP', 'Amazon SageMaker', 'Machine Learning'],
+    links: [],
+  },
+  {
+    name: 'QWER Hacks',
+    date: '2026–Present',
+    description: [
+      'Developed landing and about sections for a UCLA hackathon website using Svelte and TypeScript.',
+      'Translated Figma designs into web components, implementing dynamic countdowns and animated visual elements while collaborating with design and development teams through GitHub.',
+    ],
+    tech: ['Svelte', 'TypeScript', 'CSS', 'Figma', 'Git'],
+    links: [],
+  },
+
   {
     name: 'MindSage', date: '2025',
     description: [
@@ -198,3 +249,51 @@ export const FOOTER = {
     { heading: 'Connect', links: SOCIAL_LINKS },
   ],
 };
+
+
+export interface InvolvementEntry {
+  organization: string;
+  role: string;
+  date: string;
+  description: string;
+  tech: string[];
+}
+
+export const INVOLVEMENT: InvolvementEntry[] = [
+  {
+    organization: 'AWS at UCLA',
+    role: 'Cloud Architect',
+    date: '2026–Present',
+    description: 'Develop serverless cloud infrastructure and integrate AI services into student-led software projects.',
+    tech: ['AWS', 'Cloud Computing', 'Backend Development'],
+  },
+  {
+    organization: 'DataRes at UCLA',
+    role: 'Data Science Consultant',
+    date: '2026–Present',
+    description: 'Collaborate with clients and student consulting teams to research, prototype, and evaluate data-driven solutions.',
+    tech: ['Data Science', 'Machine Learning', 'Consulting'],
+  },
+  {
+    organization: 'ACM Dev',
+    role: 'Development Intern',
+    date: '2026–Present',
+    description: 'Contribute to collaborative web development projects, translating Figma designs into functional interfaces.',
+    tech: ['Web Development', 'Git', 'UI Implementation'],
+  },
+  {
+    organization: 'BSE Fellowship',
+    role: 'Cybersecurity Fellow',
+    date: '2026–Present',
+    description: 'Explore cybersecurity fundamentals and application security through hands-on learning.',
+    tech: ['Cybersecurity', 'Application Security'],
+  },
+  {
+    organization: 'Society of Women Engineers',
+    role: 'Technical Member',
+    date: '2026–Present',
+    description: 'Participate in technical and professional development initiatives within the UCLA engineering community.',
+    tech: ['Engineering', 'Collaboration'],
+  },
+];
+
